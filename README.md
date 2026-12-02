@@ -13,7 +13,12 @@
 
 ## Deskripsi Aplikasi
 
-[Jelaskan singkat aplikasi yang dibangun, tujuan, dan aktor (Pelanggan/Admin).]
+Koperasi Sejahtera adalah aplikasi web untuk mengelola pendaftaran anggota, pengajuan pinjaman, konfirmasi pembayaran angsuran, dan pengumuman koperasi simpan pinjam. Aplikasi dibangun dengan Laravel dan MySQL, dengan satu panel untuk admin dan satu area untuk anggota.
+
+Tujuan aplikasi:
+1. Anggota dapat mendaftar dengan foto KTP, mengajukan pinjaman dengan simulasi angsuran real-time, dan mengunggah bukti transfer.
+2. Admin dapat memverifikasi akun, pinjaman, dan pembayaran dari satu tempat, lengkap dengan alasan penolakan.
+3. Seluruh data tersimpan di database relasional dengan 4 tabel utama, sehingga riwayat pinjaman dan angsuran mudah dilacak.
 
 ## Fitur Utama
 
@@ -44,7 +49,8 @@
 
 ## Struktur Database
 
-[Daftar tabel dan relasinya, atau lampirkan gambar ERD.]
+<img width="1280" height="707" alt="image" src="https://github.com/user-attachments/assets/c1c520cf-f0d9-45ac-8be5-3ebd1e192e9e" />
+
 
 ## Instalasi
 
@@ -74,7 +80,8 @@ php artisan serve
 
 | Tools AI | Dipakai untuk | Link percakapan |
 |---|---|---|
-| ChatGPT, Claude | ChatGPT pembuat konsep dan Claude untuk proposal | ChatGPT (https://chatgpt.com/share/6b0f7756-c364-83ec-a4ed-c2677bb99db7) Claude (https://claude.ai/artifact/HnHZGaKRhapV5X41dsBF4e) |
+| ChatGPT, Claude | ChatGPT pembuat konsep dan Claude untuk proposal | ChatGPT (https://chatgpt.com/share/6b0f7756-c364-83ec-a4ed-c2677bb99db7), 
+Claude (https://claude.ai/artifact/HnHZGaKRhapV5X41dsBF4e) |
 
 ## Screenshot
 <img width="1280" height="710" alt="image" src="https://github.com/user-attachments/assets/c0351d89-ac2a-4fa4-a97d-40e11d5bbc5a" />
