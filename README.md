@@ -74,8 +74,15 @@ php artisan serve
 
 ## Dependensi
 
-[Daftar package Composer/NPM utama beserta fungsinya.]
+Aplikasi membutuhkan PHP 8.3 atau lebih baru, karena composer.json mensyaratkan ^8.3 dan composer.lock mengunci Laravel Framework v13.45.0. Tampilan memakai Bootstrap dari CDN.
 
+PHP : Ekstensi: pdo_mysql, mbstring, openssl, fileinfo, gd, plus ekstensi standar Laravel
+Composer : Memasang paket PHP
+MySQL : Untuk Database menggunakan aplikasi Laragon
+Git : Version control
+Bootstrap : Untuk UI
+Bootstrap Icons : Untuk tampilan Icon
+SweetAlert2 : Untuk tampilan konfirmasi
 ## Penggunaan AI
 
 | Tools AI | Dipakai untuk | Link percakapan |
