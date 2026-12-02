@@ -74,7 +74,7 @@ php artisan serve
 
 | Tools AI | Dipakai untuk | Link percakapan |
 |---|---|---|
-| ChatGPT | [mis. membuat migration, debugging] | [link share] |
+| ChatGPT, Claude | ChatGPT pembuat konsep dan Claude untuk proposal | ChatGPT (https://chatgpt.com/share/6b0f7756-c364-83ec-a4ed-c2677bb99db7) Claude (https://claude.ai/artifact/HnHZGaKRhapV5X41dsBF4e) |
 
 ## Screenshot
 <img width="1280" height="710" alt="image" src="https://github.com/user-attachments/assets/c0351d89-ac2a-4fa4-a97d-40e11d5bbc5a" />
