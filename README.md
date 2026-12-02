@@ -1,4 +1,4 @@
-# [Judul Aplikasi]: Case [NN] [Nama Case]
+# Koperasi Pinjaman: Case 16 Pengajuan Peminjaman Koperasi
 
 > Asesmen Kompetensi Pengembang Web (Web Developer) | LSP UMDP | Batch 8
 > Asesor: Ahmad Farisi, M.Kom.
@@ -7,9 +7,9 @@
 
 | | |
 |---|---|
-| Nama | [Nama lengkap] |
-| NPM | [NPM] |
-| Case | [NN]: [Nama case] |
+| Nama | Jason Chrisyanto |
+| NPM | 2327250027 |
+| Case | 16 : Pengajuan Peminjaman Koperasi |
 
 ## Deskripsi Aplikasi
 
@@ -36,11 +36,11 @@
 
 | Komponen | Versi / Keterangan |
 |---|---|
-| PHP | [versi] |
-| Laravel | [versi] |
-| Database | MySQL [versi], minimal 3 tabel |
-| Framework CSS | [Bootstrap/Tailwind/...] |
-| Library tambahan | [daftar library] |
+| PHP | 8.3.37 |
+| Laravel | 13.45.0 |
+| Database | MySQL 8.4.3, minimal 3 tabel |
+| Framework CSS | Bootstrap 5.3 |
+| Library tambahan | Bootstrap Icons dan SweetAlert2 |
 
 ## Struktur Database
 
@@ -63,8 +63,8 @@ php artisan serve
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | [email] | [password] |
-| Pelanggan | [email] | [password] |
+| Admin | admin@koperasi.test | password123 |
+| Pelanggan | budi@koperasi.test | password123 |
 
 ## Dependensi
 
@@ -74,8 +74,8 @@ php artisan serve
 
 | Tools AI | Dipakai untuk | Link percakapan |
 |---|---|---|
-| [ChatGPT/Claude/Gemini/...] | [mis. membuat migration, debugging] | [link share] |
+| ChatGPT | [mis. membuat migration, debugging] | [link share] |
 
 ## Screenshot
+<img width="1280" height="710" alt="image" src="https://github.com/user-attachments/assets/c0351d89-ac2a-4fa4-a97d-40e11d5bbc5a" />
 
-[Tambahkan screenshot halaman utama aplikasi.]
