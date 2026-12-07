@@ -51,6 +51,7 @@ class LoanController extends Controller
             'amount'  => ['required', 'integer', 'min:'.self::MIN_AMOUNT, 'max:'.self::MAX_AMOUNT],
             'tenor'   => ['required', 'integer', 'in:'.implode(',', self::TENORS)],
             'purpose' => ['required', 'string', 'max:255'],
+            'jaminan' => ['nullable', 'string', 'max:255'],
         ], [
             'amount.min' => 'Minimal pinjaman Rp '.number_format(self::MIN_AMOUNT, 0, ',', '.'),
             'amount.max' => 'Maksimal pinjaman Rp '.number_format(self::MAX_AMOUNT, 0, ',', '.'),
