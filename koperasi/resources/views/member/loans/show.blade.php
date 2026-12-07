@@ -47,6 +47,11 @@
             <div class="card-header">Rincian pinjaman</div>
             <div class="card-body">
                 <dl class="kv">
+                    <dt>Keperluan</dt>
+                    <dd class="fw-normal">{{ $loan->purpose }}</dd>
+
+                    <dt>Jaminan</dt>
+                    <dd class="fw-normal">{{ $loan->jaminan ?: '-' }}</dd>
                     <dt>Pokok</dt><dd class="tabular">@rupiah($loan->amount)</dd>
                     <dt>Tenor</dt><dd>{{ $loan->tenor }} bulan</dd>
                     <dt>Bunga</dt><dd>{{ rtrim(rtrim($loan->interest_rate, '0'), '.') }}% / bulan (flat)</dd>
