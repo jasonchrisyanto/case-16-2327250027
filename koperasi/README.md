@@ -261,7 +261,7 @@ Cara mendemokan: matikan MySQL di XAMPP, set `APP_DEBUG=false`, lalu buka halama
 
 | Tools AI | Dipakai untuk | Link percakapan |
 |---|---|---|
-| ChatGPT, Claude | ChatGPT pembuat konsep dan Claude untuk proposal | ChatGPT (https://chatgpt.com/share/6b0f7756-c364-83ec-a4ed-c2677bb99db7) |
+| ChatGPT dan Claude | ChatGPT pembuat konsep dan Claude untuk proses pembuatan aplikasi | ChatGPT (https://chatgpt.com/share/6b0f7756-c364-83ec-a4ed-c2677bb99db7) Claude (https://claude.ai/share/4cb84d53-9a15-4c77-bff7-fa904bb721e2) |
 
 ## Screenshot
 <img width="1895" height="910" alt="image" src="https://github.com/user-attachments/assets/86afd67b-e38c-4907-9ea6-6080ca3f9577" />
