@@ -9,20 +9,17 @@ return new class extends Migration
     /**
      * Run the migrations.
      */
-    public function up(): void
-    {
-        Schema::table('loans', function (Blueprint $table) {
-            $table->string('jaminan')->nullable()->after('purpose'); // nullable = opsional
-        });
-    }
+public function up(): void
+{
+    Schema::table('loans', function (Blueprint $table) {
+        $table->string('jaminan')->nullable()->after('purpose'); // nullable = opsional
+    });
+}
 
-    /**
-     * Reverse the migrations.
-     */
-    public function down(): void
-    {
-        Schema::table('loans', function (Blueprint $table) {
-            $table->dropColumn('jaminan');
-        });
-    }
+public function down(): void
+{
+    Schema::table('loans', function (Blueprint $table) {
+        $table->dropColumn('jaminan');
+    });
+}
 };

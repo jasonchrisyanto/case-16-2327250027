@@ -50,6 +50,14 @@
                            placeholder="Contoh: modal usaha warung, biaya pendidikan anak"
                            class="form-control @error('purpose') is-invalid @enderror" required>
                     @error('purpose') <div class="invalid-feedback">{{ $message }}</div> @enderror
+
+                    <label class="form-label mt-4" for="jaminan">
+                        Jaminan / agunan <span class="text-muted fw-normal">(opsional)</span>
+                    </label>
+                    <input id="jaminan" name="jaminan" value="{{ old('jaminan') }}" maxlength="255"
+                           placeholder="Contoh: BPKB motor, sertifikat tanah, emas 10 gram"
+                           class="form-control @error('jaminan') is-invalid @enderror">
+                    @error('jaminan') <div class="invalid-feedback">{{ $message }}</div> @enderror
                 </div>
             </div>
         </div>
