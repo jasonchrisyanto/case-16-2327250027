@@ -1,0 +1,6 @@
+@extends('errors.layout')
+@section('code', '500')
+@section('icon', 'database-x')
+@section('tone', 'rose')
+@section('heading', 'Koneksi Database Bermasalah')
+@section('message', 'Aplikasi tidak dapat terhubung ke database. Pastikan layanan MySQL berjalan, lalu coba lagi.')

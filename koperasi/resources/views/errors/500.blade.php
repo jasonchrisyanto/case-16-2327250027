@@ -1,0 +1,6 @@
+@extends('errors.layout')
+@section('code', '500')
+@section('icon', 'bug')
+@section('tone', 'rose')
+@section('heading', 'Terjadi Kesalahan Server')
+@section('message', 'Maaf, aplikasi sedang bermasalah. Kesalahan ini sudah dicatat dan akan segera ditangani.')

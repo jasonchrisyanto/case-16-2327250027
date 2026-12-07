@@ -1,0 +1,6 @@
+@extends('errors.layout')
+@section('code', '419')
+@section('icon', 'clock-history')
+@section('tone', 'amber')
+@section('heading', 'Sesi Kedaluwarsa')
+@section('message', 'Sesi Anda telah berakhir. Silakan muat ulang halaman dan coba lagi.')

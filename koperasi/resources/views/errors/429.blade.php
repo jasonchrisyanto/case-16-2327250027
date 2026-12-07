@@ -1,0 +1,6 @@
+@extends('errors.layout')
+@section('code', '429')
+@section('icon', 'hourglass-split')
+@section('tone', 'amber')
+@section('heading', 'Terlalu Banyak Percobaan')
+@section('message', 'Anda terlalu sering mencoba. Tunggu sekitar 1 menit lalu coba lagi.')
