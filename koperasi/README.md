@@ -1,5 +1,16 @@
 # Koperasi Sejahtera: Aplikasi Pengajuan Pinjaman Koperasi
 
+> Asesmen Kompetensi Pengembang Web (Web Developer) | LSP UMDP | Batch 8
+> Asesor: Ahmad Farisi, M.Kom.
+
+## Identitas Asesi
+
+| | |
+|---|---|
+| Nama | Jason Chrisyanto |
+| NPM | 2327250027 |
+| Case | 16 : Pengajuan Peminjaman Koperasi |
+
 Aplikasi web untuk mengelola **pendaftaran anggota, pengajuan pinjaman, konfirmasi pembayaran angsuran, dan pengumuman** koperasi simpan pinjam. Dibuat dengan Laravel dan MySQL.
 
 > Proyek latihan Uji Kompetensi Web Developer (LSP), Case 16: Pengajuan Pinjaman Koperasi.
@@ -247,3 +258,13 @@ Cara mendemokan: matikan MySQL di XAMPP, set `APP_DEBUG=false`, lalu buka halama
 - **Anti SQL injection**: Eloquent/Query Builder memakai prepared statement.
 - **Mass assignment** dibatasi dengan `$fillable`.
 - Cek status pendaftaran membutuhkan **email + NIK** dan dikirim via POST.
+
+| Tools AI | Dipakai untuk | Link percakapan |
+|---|---|---|
+| ChatGPT, Claude | ChatGPT pembuat konsep dan Claude untuk proposal | ChatGPT (https://chatgpt.com/share/6b0f7756-c364-83ec-a4ed-c2677bb99db7) |
+
+## Screenshot
+<img width="1895" height="910" alt="image" src="https://github.com/user-attachments/assets/86afd67b-e38c-4907-9ea6-6080ca3f9577" />
+<img width="1917" height="903" alt="image" src="https://github.com/user-attachments/assets/c4b9296e-b479-4b34-a35c-dea4bb2b15a7" />
+<img width="1917" height="906" alt="image" src="https://github.com/user-attachments/assets/23be28ef-42da-4374-932b-c6d049961d6f" />
+
